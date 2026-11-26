@@ -2,7 +2,7 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 161893,
+      "starsRaw": 161947,
       "stars": "161.9k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
@@ -10,7 +10,7 @@
     },
     {
       "repo": "wasp-lang/wasp",
-      "starsRaw": 18810,
+      "starsRaw": 18812,
       "stars": "18.8k",
       "desc": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
       "prCount": 1,
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 16663,
+      "starsRaw": 16686,
       "stars": "16.7k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,8 +26,8 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 15343,
-      "stars": "15.3k",
+      "starsRaw": 15353,
+      "stars": "15.4k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
       "url": "https://github.com/livekit/agents/pulls?q=author%3Amuzman123"
@@ -184,6 +184,12 @@
     ],
     "openPRs": [
       {
+        "repo": "abhigyanpatwari/GitNexus",
+        "title": "perf(identity): persist the analyzer identity cache on Windows",
+        "url": "https://github.com/abhigyanpatwari/GitNexus/pull/4134",
+        "date": "2026-11-26T05:32:53Z"
+      },
+      {
         "repo": "NVIDIA/NeMo-Agent-Toolkit",
         "title": "fix(mysql): match object store keys exactly",
         "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2634",
@@ -191,6 +197,12 @@
       }
     ],
     "issues": [
+      {
+        "repo": "abhigyanpatwari/GitNexus",
+        "title": "Persist the analyzer identity cache on Windows",
+        "url": "https://github.com/abhigyanpatwari/GitNexus/issues/4128",
+        "date": "2026-11-26T03:21:12Z"
+      },
       {
         "repo": "NVIDIA/NeMo-Agent-Toolkit",
         "title": "[BUG]: MySQL object store treats keys that differ only by case or accents as the same key",
@@ -259,5 +271,5 @@
       }
     ]
   },
-  "generatedAt": "2026-11-25T17:17:59.335Z"
+  "generatedAt": "2026-11-26T16:58:44.206Z"
 }
