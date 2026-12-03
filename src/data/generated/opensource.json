@@ -2,7 +2,7 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 162255,
+      "starsRaw": 162334,
       "stars": "162.3k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 16810,
+      "starsRaw": 16836,
       "stars": "16.8k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,15 +26,15 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 15432,
-      "stars": "15.4k",
+      "starsRaw": 15451,
+      "stars": "15.5k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
       "url": "https://github.com/livekit/agents/pulls?q=author%3Amuzman123"
     },
     {
       "repo": "Agenta-AI/agenta",
-      "starsRaw": 4958,
+      "starsRaw": 4960,
       "stars": "5.0k",
       "desc": "Agenta is a workspace where you and your team build agents and automations.",
       "prCount": 1,
@@ -42,7 +42,7 @@
     },
     {
       "repo": "stacklok/toolhive",
-      "starsRaw": 2367,
+      "starsRaw": 2368,
       "stars": "2.4k",
       "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "prCount": 1,
@@ -50,11 +50,17 @@
     }
   ],
   "summary": {
-    "totalMergedPRs": 21,
-    "externalRepoCount": 13
+    "totalMergedPRs": 22,
+    "externalRepoCount": 14
   },
   "activity": {
     "mergedPRs": [
+      {
+        "repo": "Zoo-Code-Org/Zoo-Code",
+        "title": "fix(settings): keep context window field editable when cleared",
+        "url": "https://github.com/Zoo-Code-Org/Zoo-Code/pull/2791",
+        "date": "2026-12-02T04:17:09Z"
+      },
       {
         "repo": "amd/gaia",
         "title": "test(api): stop the health check test failing on busy machines",
@@ -184,12 +190,6 @@
     ],
     "openPRs": [
       {
-        "repo": "Zoo-Code-Org/Zoo-Code",
-        "title": "fix(settings): keep context window field editable when cleared",
-        "url": "https://github.com/Zoo-Code-Org/Zoo-Code/pull/2791",
-        "date": "2026-12-01T04:46:06Z"
-      },
-      {
         "repo": "abhigyanpatwari/GitNexus",
         "title": "perf(identity): persist the analyzer identity cache on Windows",
         "url": "https://github.com/abhigyanpatwari/GitNexus/pull/4134",
@@ -277,5 +277,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-02T02:46:38.430Z"
+  "generatedAt": "2026-12-03T07:34:24.478Z"
 }
