@@ -2,15 +2,15 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 162738,
-      "stars": "162.7k",
+      "starsRaw": 162792,
+      "stars": "162.8k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
       "url": "https://github.com/langgenius/dify/pulls?q=author%3Amuzman123"
     },
     {
       "repo": "wasp-lang/wasp",
-      "starsRaw": 18824,
+      "starsRaw": 18823,
       "stars": "18.8k",
       "desc": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
       "prCount": 1,
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 16983,
+      "starsRaw": 17005,
       "stars": "17.0k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,15 +26,15 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 15536,
-      "stars": "15.5k",
+      "starsRaw": 15552,
+      "stars": "15.6k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
       "url": "https://github.com/livekit/agents/pulls?q=author%3Amuzman123"
     },
     {
       "repo": "Agenta-AI/agenta",
-      "starsRaw": 4978,
+      "starsRaw": 4984,
       "stars": "5.0k",
       "desc": "Agenta is a workspace where you and your team build agents and automations.",
       "prCount": 1,
@@ -42,7 +42,7 @@
     },
     {
       "repo": "stacklok/toolhive",
-      "starsRaw": 2376,
+      "starsRaw": 2379,
       "stars": "2.4k",
       "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "prCount": 1,
@@ -271,5 +271,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T21:10:46.452Z"
+  "generatedAt": "2026-12-10T22:54:58.684Z"
 }
