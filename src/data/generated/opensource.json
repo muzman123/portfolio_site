@@ -2,7 +2,7 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 162867,
+      "starsRaw": 162917,
       "stars": "162.9k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
@@ -10,7 +10,7 @@
     },
     {
       "repo": "wasp-lang/wasp",
-      "starsRaw": 18825,
+      "starsRaw": 18829,
       "stars": "18.8k",
       "desc": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
       "prCount": 1,
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 17019,
+      "starsRaw": 17038,
       "stars": "17.0k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,7 +26,7 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 15567,
+      "starsRaw": 15577,
       "stars": "15.6k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
@@ -34,7 +34,7 @@
     },
     {
       "repo": "Agenta-AI/agenta",
-      "starsRaw": 4990,
+      "starsRaw": 4991,
       "stars": "5.0k",
       "desc": "Agenta is a workspace where you and your team build agents and automations.",
       "prCount": 1,
@@ -42,7 +42,7 @@
     },
     {
       "repo": "stacklok/toolhive",
-      "starsRaw": 2383,
+      "starsRaw": 2384,
       "stars": "2.4k",
       "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "prCount": 1,
@@ -50,11 +50,23 @@
     }
   ],
   "summary": {
-    "totalMergedPRs": 22,
+    "totalMergedPRs": 24,
     "externalRepoCount": 14
   },
   "activity": {
     "mergedPRs": [
+      {
+        "repo": "muzman123/Governor",
+        "title": "Document FinOps Codex cost breakdown chart metrics",
+        "url": "https://github.com/muzman123/Governor/pull/6",
+        "date": "2026-12-12T02:55:09Z"
+      },
+      {
+        "repo": "muzman123/Governor",
+        "title": "Add Monthly Budgets & Spend Flags receipt spec",
+        "url": "https://github.com/muzman123/Governor/pull/1",
+        "date": "2026-12-11T23:46:24Z"
+      },
       {
         "repo": "Zoo-Code-Org/Zoo-Code",
         "title": "fix(settings): keep context window field editable when cleared",
@@ -190,6 +202,12 @@
     ],
     "openPRs": [
       {
+        "repo": "muzman123/Governor",
+        "title": "Add Auth Callback multi-tab rollback checklist",
+        "url": "https://github.com/muzman123/Governor/pull/7",
+        "date": "2026-12-12T02:55:15Z"
+      },
+      {
         "repo": "abhigyanpatwari/GitNexus",
         "title": "perf(identity): persist the analyzer identity cache on Windows",
         "url": "https://github.com/abhigyanpatwari/GitNexus/pull/4134",
@@ -197,6 +215,30 @@
       }
     ],
     "issues": [
+      {
+        "repo": "muzman123/Governor",
+        "title": "Include base branch SHA fallback when workflow_run head_sha is null",
+        "url": "https://github.com/muzman123/Governor/issues/5",
+        "date": "2026-12-12T02:54:57Z"
+      },
+      {
+        "repo": "muzman123/Governor",
+        "title": "Handle GitHub force-push webhook payload without dropping receipt",
+        "url": "https://github.com/muzman123/Governor/issues/4",
+        "date": "2026-12-12T02:54:55Z"
+      },
+      {
+        "repo": "muzman123/Governor",
+        "title": "Add per-PR Codex cost breakdown chart to overview card",
+        "url": "https://github.com/muzman123/Governor/issues/3",
+        "date": "2026-12-12T02:54:53Z"
+      },
+      {
+        "repo": "muzman123/Governor",
+        "title": "Fix stale OAuth state token race on multi-tab callback",
+        "url": "https://github.com/muzman123/Governor/issues/2",
+        "date": "2026-12-12T02:54:52Z"
+      },
       {
         "repo": "abhigyanpatwari/GitNexus",
         "title": "Persist the analyzer identity cache on Windows",
@@ -271,5 +313,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T23:38:39.491Z"
+  "generatedAt": "2026-12-12T22:18:35.211Z"
 }
