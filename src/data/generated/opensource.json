@@ -2,15 +2,15 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 163225,
-      "stars": "163.2k",
+      "starsRaw": 163276,
+      "stars": "163.3k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
       "url": "https://github.com/langgenius/dify/pulls?q=author%3Amuzman123"
     },
     {
       "repo": "wasp-lang/wasp",
-      "starsRaw": 18832,
+      "starsRaw": 18836,
       "stars": "18.8k",
       "desc": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
       "prCount": 1,
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 17111,
+      "starsRaw": 17137,
       "stars": "17.1k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,7 +26,7 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 15620,
+      "starsRaw": 15633,
       "stars": "15.6k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
@@ -34,7 +34,7 @@
     },
     {
       "repo": "Agenta-AI/agenta",
-      "starsRaw": 4996,
+      "starsRaw": 4999,
       "stars": "5.0k",
       "desc": "Agenta is a workspace where you and your team build agents and automations.",
       "prCount": 1,
@@ -42,7 +42,7 @@
     },
     {
       "repo": "stacklok/toolhive",
-      "starsRaw": 2395,
+      "starsRaw": 2398,
       "stars": "2.4k",
       "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "prCount": 1,
@@ -313,5 +313,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T13:16:09.867Z"
+  "generatedAt": "2026-12-18T12:53:58.368Z"
 }
