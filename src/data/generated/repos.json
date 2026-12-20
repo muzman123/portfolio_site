@@ -1,6 +1,16 @@
 {
   "repos": [
     {
+      "name": "joobi-site",
+      "description": "joobi.fyi landing page",
+      "html_url": "https://github.com/muzman123/joobi-site",
+      "homepage": "",
+      "language": "HTML",
+      "topics": [],
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-20T11:57:56Z"
+    },
+    {
       "name": "selfhost_doctor",
       "description": "A Command Line Auditor for Self Hosting",
       "html_url": "https://github.com/muzman123/selfhost_doctor",
@@ -81,5 +91,5 @@
       "pushed_at": "2024-04-29T04:56:08Z"
     }
   ],
-  "generatedAt": "2026-12-19T12:20:24.510Z"
+  "generatedAt": "2026-12-20T12:27:20.924Z"
 }
