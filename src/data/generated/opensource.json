@@ -2,8 +2,8 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 163538,
-      "stars": "163.5k",
+      "starsRaw": 163588,
+      "stars": "163.6k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
       "url": "https://github.com/langgenius/dify/pulls?q=author%3Amuzman123"
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 17190,
+      "starsRaw": 17207,
       "stars": "17.2k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,7 +26,7 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 15979,
+      "starsRaw": 16007,
       "stars": "16.0k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
@@ -34,7 +34,7 @@
     },
     {
       "repo": "Agenta-AI/agenta",
-      "starsRaw": 5011,
+      "starsRaw": 5012,
       "stars": "5.0k",
       "desc": "Agenta is a workspace where you and your team build agents and automations.",
       "prCount": 1,
@@ -42,7 +42,7 @@
     },
     {
       "repo": "stacklok/toolhive",
-      "starsRaw": 2403,
+      "starsRaw": 2404,
       "stars": "2.4k",
       "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "prCount": 1,
@@ -313,5 +313,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-22T14:11:54.308Z"
+  "generatedAt": "2026-12-23T13:55:52.732Z"
 }
