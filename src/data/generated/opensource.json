@@ -2,15 +2,15 @@
   "contributions": [
     {
       "repo": "langgenius/dify",
-      "starsRaw": 164036,
-      "stars": "164.0k",
+      "starsRaw": 164071,
+      "stars": "164.1k",
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "prCount": 1,
       "url": "https://github.com/langgenius/dify/pulls?q=author%3Amuzman123"
     },
     {
       "repo": "wasp-lang/wasp",
-      "starsRaw": 18856,
+      "starsRaw": 18854,
       "stars": "18.9k",
       "desc": "The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.",
       "prCount": 1,
@@ -18,7 +18,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "starsRaw": 17377,
+      "starsRaw": 17385,
       "stars": "17.4k",
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "prCount": 1,
@@ -26,8 +26,8 @@
     },
     {
       "repo": "livekit/agents",
-      "starsRaw": 16144,
-      "stars": "16.1k",
+      "starsRaw": 16153,
+      "stars": "16.2k",
       "desc": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
       "prCount": 1,
       "url": "https://github.com/livekit/agents/pulls?q=author%3Amuzman123"
@@ -42,7 +42,7 @@
     },
     {
       "repo": "stacklok/toolhive",
-      "starsRaw": 2429,
+      "starsRaw": 2430,
       "stars": "2.4k",
       "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
       "prCount": 1,
@@ -313,5 +313,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-31T14:39:02.745Z"
+  "generatedAt": "2027-01-01T15:02:26.363Z"
 }
